@@ -1,0 +1,71 @@
+{
+  "type": "silentgear:simple",
+  "parent": "silentgear:empty",
+  "crafting": {
+    "can_salvage": true,
+    "categories": ["metal", "advanced"],
+    "ingredient": "minecake:mythrite_ingot"
+  },
+  "display": {
+    "color": "#FFD4A3FF",
+    "main_texture_type": "HIGH_CONTRAST",
+    "name": {
+      "text": "Mythrite"
+    },
+    "name_prefix": ""
+  },
+  "properties": {
+    "silentgear:main": {
+      "durability": 1800.0,
+      "armor_durability": 30.0,
+      "armor": 18.0,
+      "armor/boots": 3.0,
+      "armor/chestplate": 7.0,
+      "armor/helmet": 3.0,
+      "armor/leggings": 5.0,
+      "armor_toughness": 2.5,
+      "attack_damage": 3.5,
+      "attack_speed": 0.0,
+      "enchantment_value": 18.0,
+      "harvest_speed": 7.0,
+      "harvest_tier": {
+        "incorrect_blocks_for_tool": "silentgear:incorrect_for_diamond_tools",
+        "level_hint": "3",
+        "name": "diamond"
+      },
+      "knockback_resistance": 0.0,
+      "magic_damage": 2.0,
+      "rarity": 60.0,
+      "traits": [
+        {
+          "trait": "silentgear:stellar",
+          "level": 2,
+          "conditions": []
+        },
+        {
+          "trait": "silentgear:malleable",
+          "level": 3,
+          "conditions": []
+        }
+      ]
+    },
+    "silentgear:rod": {
+      "durability": {
+        "operation": "MULTIPLY_BASE",
+        "value": 0.1
+      },
+      "harvest_speed": {
+        "operation": "MULTIPLY_BASE",
+        "value": 0.05
+      },
+      "rarity": 60.0,
+      "traits": [
+        {
+          "trait": "silentgear:malleable",
+          "level": 2,
+          "conditions": []
+        }
+      ]
+    }
+  }
+}

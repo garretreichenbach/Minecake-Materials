@@ -1,0 +1,71 @@
+{
+  "type": "silentgear:simple",
+  "parent": "silentgear:empty",
+  "crafting": {
+    "can_salvage": true,
+    "categories": ["metal", "intermediate"],
+    "ingredient": "minecake:frosteel_ingot"
+  },
+  "display": {
+    "color": "#FFA8D8EA",
+    "main_texture_type": "HIGH_CONTRAST",
+    "name": {
+      "text": "Frosteel"
+    },
+    "name_prefix": ""
+  },
+  "properties": {
+    "silentgear:main": {
+      "durability": 400.0,
+      "armor_durability": 18.0,
+      "armor": 16.0,
+      "armor/boots": 3.0,
+      "armor/chestplate": 6.0,
+      "armor/helmet": 2.0,
+      "armor/leggings": 5.0,
+      "armor_toughness": 0.5,
+      "attack_damage": 2.0,
+      "attack_speed": 0.2,
+      "enchantment_value": 14.0,
+      "harvest_speed": 7.5,
+      "harvest_tier": {
+        "incorrect_blocks_for_tool": "silentgear:incorrect_for_iron_tools",
+        "level_hint": "2",
+        "name": "iron"
+      },
+      "knockback_resistance": 0.0,
+      "magic_damage": 1.0,
+      "rarity": 30.0,
+      "traits": [
+        {
+          "trait": "silentgear:flexible",
+          "level": 3,
+          "conditions": []
+        },
+        {
+          "trait": "silentgear:aquatic",
+          "level": 2,
+          "conditions": []
+        }
+      ]
+    },
+    "silentgear:rod": {
+      "durability": {
+        "operation": "MULTIPLY_BASE",
+        "value": 0.05
+      },
+      "harvest_speed": {
+        "operation": "MULTIPLY_BASE",
+        "value": 0.05
+      },
+      "rarity": 30.0,
+      "traits": [
+        {
+          "trait": "silentgear:flexible",
+          "level": 2,
+          "conditions": []
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "type": "silentgear:simple",
+  "parent": "silentgear:empty",
+  "crafting": {
+    "can_salvage": false,
+    "categories": ["gem", "basic"],
+    "ingredient": "aether:ambrosium_shard"
+  },
+  "display": {
+    "color": "#FFFFEF82",
+    "main_texture_type": "HIGH_CONTRAST",
+    "name": {
+      "text": "Ambrosium"
+    },
+    "name_prefix": ""
+  },
+  "properties": {
+    "silentgear:coating": {
+      "magic_damage": {
+        "operation": "ADD",
+        "value": 0.5
+      },
+      "enchantment_value": {
+        "operation": "ADD",
+        "value": 5.0
+      },
+      "durability": {
+        "operation": "MULTIPLY_BASE",
+        "value": 0.03
+      },
+      "rarity": 15.0,
+      "traits": [
+        {
+          "trait": "silentgear:renew",
+          "level": 1,
+          "conditions": []
+        },
+        {
+          "trait": "silentgear:lustrous",
+          "level": 2,
+          "conditions": []
+        }
+      ]
+    }
+  }
+}

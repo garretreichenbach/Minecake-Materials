@@ -1,0 +1,67 @@
+{
+  "type": "silentgear:simple",
+  "parent": "silentgear:empty",
+  "crafting": {
+    "can_salvage": true,
+    "categories": ["metal", "intermediate"],
+    "ingredient": "eternal_starlight:deepsilver_ingot"
+  },
+  "display": {
+    "color": "#FFA0B0C0",
+    "main_texture_type": "HIGH_CONTRAST",
+    "name": {
+      "text": "Deepsilver"
+    },
+    "name_prefix": ""
+  },
+  "properties": {
+    "silentgear:main": {
+      "durability": 300.0,
+      "armor_durability": 16.0,
+      "armor": 16.0,
+      "armor/boots": 3.0,
+      "armor/chestplate": 6.0,
+      "armor/helmet": 2.0,
+      "armor/leggings": 5.0,
+      "armor_toughness": 0.5,
+      "attack_damage": 2.0,
+      "attack_speed": 0.05,
+      "enchantment_value": 12.0,
+      "harvest_speed": 6.5,
+      "harvest_tier": {
+        "incorrect_blocks_for_tool": "silentgear:incorrect_for_iron_tools",
+        "level_hint": "2",
+        "name": "iron"
+      },
+      "knockback_resistance": 0.2,
+      "magic_damage": 0.5,
+      "rarity": 25.0,
+      "traits": [
+        {
+          "trait": "silentgear:flexible",
+          "level": 2,
+          "conditions": []
+        },
+        {
+          "trait": "silentgear:light",
+          "level": 2,
+          "conditions": []
+        }
+      ]
+    },
+    "silentgear:rod": {
+      "durability": {
+        "operation": "MULTIPLY_BASE",
+        "value": 0.05
+      },
+      "rarity": 25.0,
+      "traits": [
+        {
+          "trait": "silentgear:light",
+          "level": 1,
+          "conditions": []
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "type": "silentgear:simple",
+  "parent": "silentgear:empty",
+  "crafting": {
+    "can_salvage": true,
+    "categories": ["gem", "advanced"],
+    "ingredient": "minecake:voidcrystal"
+  },
+  "display": {
+    "color": "#FF1A0A2E",
+    "main_texture_type": "HIGH_CONTRAST",
+    "name": {
+      "text": "Voidcrystal"
+    },
+    "name_prefix": ""
+  },
+  "properties": {
+    "silentgear:main": {
+      "durability": 2200.0,
+      "armor_durability": 35.0,
+      "armor": 20.0,
+      "armor/boots": 3.0,
+      "armor/chestplate": 8.0,
+      "armor/helmet": 3.0,
+      "armor/leggings": 6.0,
+      "armor_toughness": 2.0,
+      "attack_damage": 2.5,
+      "attack_speed": -0.1,
+      "enchantment_value": 8.0,
+      "harvest_speed": 5.0,
+      "harvest_tier": {
+        "incorrect_blocks_for_tool": "silentgear:incorrect_for_diamond_tools",
+        "level_hint": "3",
+        "name": "diamond"
+      },
+      "knockback_resistance": 0.05,
+      "magic_damage": 4.0,
+      "rarity": 70.0,
+      "traits": [
+        {
+          "trait": "silentgear:reach",
+          "level": 2,
+          "conditions": []
+        },
+        {
+          "trait": "silentgear:moonwalker",
+          "level": 2,
+          "conditions": []
+        }
+      ]
+    },
+    "silentgear:tip": {
+      "durability": {
+        "operation": "ADD",
+        "value": 200.0
+      },
+      "magic_damage": {
+        "operation": "ADD",
+        "value": 1.5
+      },
+      "rarity": 70.0,
+      "traits": [
+        {
+          "trait": "silentgear:reach",
+          "level": 1,
+          "conditions": []
+        }
+      ]
+    }
+  }
+}

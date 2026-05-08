@@ -1,0 +1,76 @@
+{
+  "type": "silentgear:simple",
+  "parent": "silentgear:empty",
+  "crafting": {
+    "can_salvage": true,
+    "categories": ["metal", "endgame"],
+    "ingredient": "eternal_starlight:unrealium_ingot"
+  },
+  "display": {
+    "color": "#FFFF00FF",
+    "main_texture_type": "HIGH_CONTRAST",
+    "name": {
+      "text": "Unrealium"
+    },
+    "name_prefix": ""
+  },
+  "properties": {
+    "silentgear:main": {
+      "durability": 3000.0,
+      "armor_durability": 45.0,
+      "armor": 24.0,
+      "armor/boots": 4.0,
+      "armor/chestplate": 8.0,
+      "armor/helmet": 5.0,
+      "armor/leggings": 7.0,
+      "armor_toughness": 4.0,
+      "attack_damage": 5.0,
+      "attack_speed": 0.0,
+      "enchantment_value": 18.0,
+      "harvest_speed": 10.0,
+      "harvest_tier": {
+        "incorrect_blocks_for_tool": "silentgear:incorrect_for_netherite_tools",
+        "level_hint": "4",
+        "name": "netherite"
+      },
+      "knockback_resistance": 0.15,
+      "magic_damage": 3.0,
+      "rarity": 90.0,
+      "traits": [
+        {
+          "trait": "silentgear:indestructible",
+          "level": 1,
+          "conditions": [
+            {
+              "type": "silentgear:material_count",
+              "count": 3
+            }
+          ]
+        },
+        {
+          "trait": "silentgear:mighty",
+          "level": 3,
+          "conditions": []
+        }
+      ]
+    },
+    "silentgear:rod": {
+      "durability": {
+        "operation": "MULTIPLY_BASE",
+        "value": 0.2
+      },
+      "harvest_speed": {
+        "operation": "MULTIPLY_BASE",
+        "value": 0.1
+      },
+      "rarity": 90.0,
+      "traits": [
+        {
+          "trait": "silentgear:mighty",
+          "level": 2,
+          "conditions": []
+        }
+      ]
+    }
+  }
+}

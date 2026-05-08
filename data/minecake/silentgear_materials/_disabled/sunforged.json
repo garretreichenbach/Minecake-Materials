@@ -1,0 +1,77 @@
+{
+  "type": "silentgear:simple",
+  "parent": "silentgear:empty",
+  "crafting": {
+    "can_salvage": true,
+    "categories": ["metal", "advanced"],
+    "ingredient": "minecake:sunforged_ingot"
+  },
+  "display": {
+    "color": "#FFFFD700",
+    "main_texture_type": "HIGH_CONTRAST",
+    "name": {
+      "text": "Sunforged"
+    },
+    "name_prefix": ""
+  },
+  "properties": {
+    "silentgear:main": {
+      "durability": 1400.0,
+      "armor_durability": 28.0,
+      "armor": 18.0,
+      "armor/boots": 3.0,
+      "armor/chestplate": 7.0,
+      "armor/helmet": 3.0,
+      "armor/leggings": 5.0,
+      "armor_toughness": 2.0,
+      "attack_damage": 2.5,
+      "attack_speed": 0.0,
+      "enchantment_value": 22.0,
+      "harvest_speed": 6.5,
+      "harvest_tier": {
+        "incorrect_blocks_for_tool": "silentgear:incorrect_for_diamond_tools",
+        "level_hint": "3",
+        "name": "diamond"
+      },
+      "knockback_resistance": 0.0,
+      "magic_damage": 2.0,
+      "magic_armor": 8.0,
+      "rarity": 55.0,
+      "traits": [
+        {
+          "trait": "silentgear:lustrous",
+          "level": 3,
+          "conditions": []
+        },
+        {
+          "trait": "silentgear:flame_ward",
+          "level": 1,
+          "conditions": [
+            {
+              "type": "silentgear:material_count",
+              "count": 3
+            }
+          ]
+        }
+      ]
+    },
+    "silentgear:coating": {
+      "armor": {
+        "operation": "ADD",
+        "value": 1.0
+      },
+      "magic_armor": {
+        "operation": "ADD",
+        "value": 2.0
+      },
+      "rarity": 55.0,
+      "traits": [
+        {
+          "trait": "silentgear:lustrous",
+          "level": 2,
+          "conditions": []
+        }
+      ]
+    }
+  }
+}

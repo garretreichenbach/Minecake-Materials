@@ -1,0 +1,71 @@
+{
+  "type": "silentgear:simple",
+  "parent": "silentgear:empty",
+  "crafting": {
+    "can_salvage": true,
+    "categories": ["gem", "intermediate"],
+    "ingredient": "eternal_starlight:glacite_shard"
+  },
+  "display": {
+    "color": "#FF9EDDFF",
+    "main_texture_type": "HIGH_CONTRAST",
+    "name": {
+      "text": "Glacite"
+    },
+    "name_prefix": ""
+  },
+  "properties": {
+    "silentgear:main": {
+      "durability": 400.0,
+      "armor_durability": 12.0,
+      "armor": 10.0,
+      "armor/boots": 2.0,
+      "armor/chestplate": 3.0,
+      "armor/helmet": 2.0,
+      "armor/leggings": 3.0,
+      "armor_toughness": 0.0,
+      "attack_damage": 3.5,
+      "attack_speed": 0.1,
+      "enchantment_value": 16.0,
+      "harvest_speed": 8.5,
+      "harvest_tier": {
+        "incorrect_blocks_for_tool": "silentgear:incorrect_for_diamond_tools",
+        "level_hint": "3",
+        "name": "diamond"
+      },
+      "knockback_resistance": 0.0,
+      "magic_damage": 2.0,
+      "rarity": 35.0,
+      "traits": [
+        {
+          "trait": "silentgear:brittle",
+          "level": 2,
+          "conditions": []
+        },
+        {
+          "trait": "silentgear:sharp",
+          "level": 3,
+          "conditions": []
+        }
+      ]
+    },
+    "silentgear:tip": {
+      "attack_damage": {
+        "operation": "ADD",
+        "value": 1.0
+      },
+      "harvest_speed": {
+        "operation": "ADD",
+        "value": 1.5
+      },
+      "rarity": 35.0,
+      "traits": [
+        {
+          "trait": "silentgear:sharp",
+          "level": 2,
+          "conditions": []
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "type": "silentgear:simple",
+  "parent": "silentgear:empty",
+  "crafting": {
+    "can_salvage": true,
+    "categories": ["organic", "intermediate"],
+    "gear_type_blacklist": ["silentgear:armor"],
+    "ingredient": "minecake:bloodthorn"
+  },
+  "display": {
+    "color": "#FF8B0000",
+    "main_texture_type": "LOW_CONTRAST",
+    "name": {
+      "text": "Bloodthorn"
+    },
+    "name_prefix": ""
+  },
+  "properties": {
+    "silentgear:main": {
+      "durability": 180.0,
+      "armor_durability": 8.0,
+      "armor": 6.0,
+      "armor/boots": 1.0,
+      "armor/chestplate": 2.0,
+      "armor/helmet": 1.0,
+      "armor/leggings": 2.0,
+      "armor_toughness": 0.0,
+      "attack_damage": 4.5,
+      "attack_speed": 0.3,
+      "enchantment_value": 10.0,
+      "harvest_speed": 5.0,
+      "harvest_tier": {
+        "incorrect_blocks_for_tool": "silentgear:incorrect_for_iron_tools",
+        "level_hint": "2",
+        "name": "iron"
+      },
+      "knockback_resistance": 0.0,
+      "magic_damage": 1.5,
+      "rarity": 35.0,
+      "traits": [
+        {
+          "trait": "silentgear:jagged",
+          "level": 3,
+          "conditions": []
+        },
+        {
+          "trait": "silentgear:venom",
+          "level": 2,
+          "conditions": []
+        }
+      ]
+    },
+    "silentgear:tip": {
+      "attack_damage": {
+        "operation": "ADD",
+        "value": 1.5
+      },
+      "rarity": 35.0,
+      "traits": [
+        {
+          "trait": "silentgear:venom",
+          "level": 1,
+          "conditions": []
+        }
+      ]
+    }
+  }
+}

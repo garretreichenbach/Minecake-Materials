@@ -1,0 +1,71 @@
+{
+  "type": "silentgear:simple",
+  "parent": "silentgear:empty",
+  "crafting": {
+    "can_salvage": true,
+    "categories": ["gem", "intermediate"],
+    "ingredient": "aether:zanite_gemstone"
+  },
+  "display": {
+    "color": "#FF7B5EA7",
+    "main_texture_type": "HIGH_CONTRAST",
+    "name": {
+      "text": "Zanite"
+    },
+    "name_prefix": ""
+  },
+  "properties": {
+    "silentgear:main": {
+      "durability": 250.0,
+      "armor_durability": 15.0,
+      "armor": 15.0,
+      "armor/boots": 2.0,
+      "armor/chestplate": 6.0,
+      "armor/helmet": 2.0,
+      "armor/leggings": 5.0,
+      "armor_toughness": 0.0,
+      "attack_damage": 2.0,
+      "attack_speed": 0.0,
+      "enchantment_value": 9.0,
+      "harvest_speed": 6.0,
+      "harvest_tier": {
+        "incorrect_blocks_for_tool": "silentgear:incorrect_for_iron_tools",
+        "level_hint": "2",
+        "name": "iron"
+      },
+      "knockback_resistance": 0.0,
+      "magic_damage": 1.0,
+      "rarity": 20.0,
+      "traits": [
+        {
+          "trait": "silentgear:accelerate",
+          "level": 3,
+          "conditions": []
+        },
+        {
+          "trait": "silentgear:jagged",
+          "level": 2,
+          "conditions": []
+        }
+      ]
+    },
+    "silentgear:tip": {
+      "attack_damage": {
+        "operation": "ADD",
+        "value": 0.5
+      },
+      "harvest_speed": {
+        "operation": "ADD",
+        "value": 1.0
+      },
+      "rarity": 20.0,
+      "traits": [
+        {
+          "trait": "silentgear:accelerate",
+          "level": 2,
+          "conditions": []
+        }
+      ]
+    }
+  }
+}

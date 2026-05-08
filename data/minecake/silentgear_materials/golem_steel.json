@@ -1,0 +1,67 @@
+{
+  "type": "silentgear:simple",
+  "parent": "silentgear:empty",
+  "crafting": {
+    "can_salvage": true,
+    "categories": ["metal", "endgame"],
+    "ingredient": "eternal_starlight:golem_steel_ingot"
+  },
+  "display": {
+    "color": "#FF708090",
+    "main_texture_type": "HIGH_CONTRAST",
+    "name": {
+      "text": "Golem Steel"
+    },
+    "name_prefix": ""
+  },
+  "properties": {
+    "silentgear:main": {
+      "durability": 2031.0,
+      "armor_durability": 37.0,
+      "armor": 22.0,
+      "armor/boots": 4.0,
+      "armor/chestplate": 8.0,
+      "armor/helmet": 4.0,
+      "armor/leggings": 6.0,
+      "armor_toughness": 3.0,
+      "attack_damage": 4.0,
+      "attack_speed": -0.1,
+      "enchantment_value": 12.0,
+      "harvest_speed": 9.0,
+      "harvest_tier": {
+        "incorrect_blocks_for_tool": "silentgear:incorrect_for_netherite_tools",
+        "level_hint": "4",
+        "name": "netherite"
+      },
+      "knockback_resistance": 0.1,
+      "magic_damage": 1.0,
+      "rarity": 70.0,
+      "traits": [
+        {
+          "trait": "silentgear:sturdy",
+          "level": 3,
+          "conditions": []
+        },
+        {
+          "trait": "silentgear:bastion",
+          "level": 2,
+          "conditions": []
+        }
+      ]
+    },
+    "silentgear:rod": {
+      "durability": {
+        "operation": "MULTIPLY_BASE",
+        "value": 0.15
+      },
+      "rarity": 70.0,
+      "traits": [
+        {
+          "trait": "silentgear:sturdy",
+          "level": 2,
+          "conditions": []
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "type": "silentgear:simple",
+  "parent": "silentgear:empty",
+  "crafting": {
+    "can_salvage": true,
+    "categories": ["gem", "intermediate"],
+    "ingredient": "minecake:aetherglass_shard"
+  },
+  "display": {
+    "color": "#CCECF0FF",
+    "main_texture_type": "HIGH_CONTRAST",
+    "name": {
+      "text": "Aetherglass"
+    },
+    "name_prefix": ""
+  },
+  "properties": {
+    "silentgear:main": {
+      "durability": 200.0,
+      "armor_durability": 6.0,
+      "armor": 4.0,
+      "armor/boots": 1.0,
+      "armor/chestplate": 1.0,
+      "armor/helmet": 1.0,
+      "armor/leggings": 1.0,
+      "armor_toughness": 0.0,
+      "attack_damage": 1.5,
+      "attack_speed": 0.1,
+      "enchantment_value": 28.0,
+      "harvest_speed": 4.0,
+      "harvest_tier": {
+        "incorrect_blocks_for_tool": "silentgear:incorrect_for_iron_tools",
+        "level_hint": "2",
+        "name": "iron"
+      },
+      "knockback_resistance": 0.0,
+      "magic_damage": 5.0,
+      "magic_armor": 10.0,
+      "rarity": 40.0,
+      "traits": [
+        {
+          "trait": "silentgear:holy",
+          "level": 3,
+          "conditions": []
+        },
+        {
+          "trait": "silentgear:lucky",
+          "level": 3,
+          "conditions": []
+        }
+      ]
+    },
+    "silentgear:tip": {
+      "magic_damage": {
+        "operation": "ADD",
+        "value": 2.0
+      },
+      "enchantment_value": {
+        "operation": "ADD",
+        "value": 5.0
+      },
+      "rarity": 40.0,
+      "traits": [
+        {
+          "trait": "silentgear:holy",
+          "level": 2,
+          "conditions": []
+        }
+      ]
+    }
+  }
+}

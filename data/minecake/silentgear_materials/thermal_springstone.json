@@ -1,0 +1,67 @@
+{
+  "type": "silentgear:simple",
+  "parent": "silentgear:empty",
+  "crafting": {
+    "can_salvage": true,
+    "categories": ["metal", "advanced"],
+    "ingredient": "eternal_starlight:thermal_springstone_ingot"
+  },
+  "display": {
+    "color": "#FFFF6B35",
+    "main_texture_type": "HIGH_CONTRAST",
+    "name": {
+      "text": "Thermal Springstone"
+    },
+    "name_prefix": ""
+  },
+  "properties": {
+    "silentgear:main": {
+      "durability": 1200.0,
+      "armor_durability": 25.0,
+      "armor": 17.0,
+      "armor/boots": 3.0,
+      "armor/chestplate": 6.0,
+      "armor/helmet": 3.0,
+      "armor/leggings": 5.0,
+      "armor_toughness": 1.5,
+      "attack_damage": 3.0,
+      "attack_speed": 0.0,
+      "enchantment_value": 10.0,
+      "harvest_speed": 7.0,
+      "harvest_tier": {
+        "incorrect_blocks_for_tool": "silentgear:incorrect_for_diamond_tools",
+        "level_hint": "3",
+        "name": "diamond"
+      },
+      "knockback_resistance": 0.0,
+      "magic_damage": 1.5,
+      "rarity": 45.0,
+      "traits": [
+        {
+          "trait": "silentgear:magmatic",
+          "level": 1,
+          "conditions": []
+        },
+        {
+          "trait": "silentgear:fireproof",
+          "level": 1,
+          "conditions": []
+        }
+      ]
+    },
+    "silentgear:rod": {
+      "durability": {
+        "operation": "MULTIPLY_BASE",
+        "value": 0.08
+      },
+      "rarity": 45.0,
+      "traits": [
+        {
+          "trait": "silentgear:fireproof",
+          "level": 1,
+          "conditions": []
+        }
+      ]
+    }
+  }
+}

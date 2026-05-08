@@ -1,0 +1,72 @@
+{
+  "type": "silentgear:simple",
+  "parent": "silentgear:empty",
+  "crafting": {
+    "can_salvage": true,
+    "categories": ["gem", "advanced"],
+    "ingredient": "aether:enchanted_gravitite"
+  },
+  "display": {
+    "color": "#FFE75480",
+    "main_texture_type": "HIGH_CONTRAST",
+    "name": {
+      "text": "Gravitite"
+    },
+    "name_prefix": ""
+  },
+  "properties": {
+    "silentgear:main": {
+      "durability": 1561.0,
+      "armor_durability": 33.0,
+      "armor": 20.0,
+      "armor/boots": 3.0,
+      "armor/chestplate": 8.0,
+      "armor/helmet": 3.0,
+      "armor/leggings": 6.0,
+      "armor_toughness": 2.0,
+      "attack_damage": 3.0,
+      "attack_speed": 0.0,
+      "enchantment_value": 10.0,
+      "harvest_speed": 8.0,
+      "harvest_tier": {
+        "incorrect_blocks_for_tool": "silentgear:incorrect_for_diamond_tools",
+        "level_hint": "3",
+        "name": "diamond"
+      },
+      "knockback_resistance": 0.0,
+      "magic_damage": 1.5,
+      "rarity": 50.0,
+      "traits": [
+        {
+          "trait": "silentgear:moonwalker",
+          "level": 2,
+          "conditions": []
+        },
+        {
+          "trait": "silentgear:bounce",
+          "level": 1,
+          "conditions": [
+            {
+              "type": "silentgear:material_count",
+              "count": 3
+            }
+          ]
+        }
+      ]
+    },
+    "silentgear:rod": {
+      "durability": {
+        "operation": "MULTIPLY_BASE",
+        "value": 0.1
+      },
+      "rarity": 50.0,
+      "traits": [
+        {
+          "trait": "silentgear:moonwalker",
+          "level": 1,
+          "conditions": []
+        }
+      ]
+    }
+  }
+}

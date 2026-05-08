@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecake:mythrite_ingot"
+    },
+    "title": {
+      "translate": "advancement.minecake.mythrite_discovery.title"
+    },
+    "description": {
+      "translate": "advancement.minecake.mythrite_discovery.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": true
+  },
+  "criteria": {
+    "pick_up_mythrite": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecake:mythrite_ingot"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "item.minecake.mythrite_ingot": "Mythrite Ingot",
+  "item.minecake.voidcrystal": "Voidcrystal",
+  "item.minecake.frosteel_ingot": "Frosteel Ingot",
+  "item.minecake.sunforged_ingot": "Sunforged Ingot",
+  "item.minecake.bloodthorn": "Bloodthorn",
+  "item.minecake.aetherglass_shard": "Aetherglass Shard",
+
+  "itemGroup.minecake": "Minecake Materials",
+
+  "advancement.minecake.mythrite_discovery.title": "Struck by Brilliance",
+  "advancement.minecake.mythrite_discovery.description": "Pick up a Mythrite Ingot, forged by lightning from Aethersent metal"
+}
